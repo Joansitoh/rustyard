@@ -467,7 +467,6 @@ fn person_id(p: &Person) -> String {
     format!("{SITE}/about/#{}", p.login.to_lowercase())
 }
 
-/// Rustyard itself, made by the people in [`PEOPLE`].
 fn rustyard_ld() -> Vec<Value> {
     let people: Vec<Value> = PEOPLE.iter().map(|p| json!({ "@id": person_id(p) })).collect();
     vec![
@@ -632,7 +631,6 @@ fn replaces(index: &Index, app: &App) -> Vec<String> {
         .collect()
 }
 
-/// The labels beside an app's name, on its card and at the top of its page.
 fn flags(app: &App) -> String {
     let mut flag = String::new();
     if app.unofficial().is_some() {
