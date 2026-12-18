@@ -404,7 +404,6 @@ fn json<T: serde::Serialize>(value: &T) -> rustyard_core::Result<Vec<u8>> {
     Ok(v)
 }
 
-/// How AI agents and other programs can use Rustyard.
 fn agents_page(index: &Index) -> String {
     let body = format!(
         r#"<h1>Use Rustyard from AI agents</h1>
